@@ -25,14 +25,22 @@ public class DragButtonHolder : MonoBehaviour
         currentButton = button;
         button.transform.position = transform.position;
         hasButton = true;
-        s3.holderHave++;
+        if (s3 != null)
+        {
+            s3.holderHave++;
+        }
+        
     }
 
     public void RemoveButton()
     {
         currentButton = null;
         hasButton = false;
-        s3.holderHave--;
+        if (s3 != null)
+        {
+            s3.holderHave--;
+        }
+        
     }
 
     public bool GetHasButton()

@@ -1,6 +1,5 @@
 using UnityEngine;
 using UnityEngine.SceneManagement;
-using static UnityEditorInternal.ReorderableList;
 using UnityEngine.UI;
 
 public class Sequence1 : MonoBehaviour
